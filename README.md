@@ -1,16 +1,14 @@
-## Hi there 👋
+# Gabriel Costa
 
-<!--
-**4nark1/4nark1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**'Desenvolvedor Back-End'**
 
-Here are some ideas to get you started:
+Sou desenvolvedor de software com foco em desenvolvimento backend, buscando me especializar em Java e nas principais tecnologias e boas práticas que tornam sistemas escaláveis, eficientes e fáceis de manter. Tenho uma base sólida em programação orientada a objetos, modelagem de software e práticas de engenharia que apoiam o desenvolvimento de aplicações robustas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tecnologias
+
+<img
+  align="left"
+  alt="GitHub Stats"
+  height="200"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=4nark1&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=5"
+/>
